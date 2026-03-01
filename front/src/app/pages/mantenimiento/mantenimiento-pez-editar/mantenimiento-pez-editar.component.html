@@ -1,0 +1,82 @@
+<div class="modal-content p-4 bg-white rounded shadow">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h3 class="m-0">{{ modo === 'crear' ? 'Registrar' : 'Editar' }} Pez</h3>
+    <button type="button" class="btn-close" aria-label="Cerrar" (click)="cancelar()"></button>
+  </div>
+
+  <form (ngSubmit)="guardar()" #form="ngForm">
+    <div class="mb-3">
+      <label class="form-label fw-bold">Categoría / Familia</label>
+      <select class="form-select" [(ngModel)]="pezForm.idCategoria" name="idCategoria" required>
+        <option value="0" disabled>Seleccione una categoría</option>
+        @for (c of categorias; track c.id) {
+          <option [value]="c.id">{{ c.nombreCategoria }}</option>
+        }
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label fw-bold">Especie Científica</label>
+      <input
+        type="text"
+        class="form-control"
+        [(ngModel)]="pezForm.especie"
+        name="especie"
+        required
+        placeholder="Ej: Amphiprioninae"
+      />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label fw-bold">Nombre Común</label>
+      <input
+        type="text"
+        class="form-control"
+        [(ngModel)]="pezForm.nombreComun"
+        name="nombreComun"
+        required
+        placeholder="Ej: Pez Payaso"
+      />
+    </div>
+
+    <div class="row">
+      <div class="col-md-6 mb-3">
+        <label class="form-label fw-bold">Coloración</label>
+        <input 
+          type="text" 
+          class="form-control" 
+          [(ngModel)]="pezForm.color" 
+          name="color" 
+          placeholder="Ej: Naranja/Blanco"
+        />
+      </div>
+      <div class="col-md-6 mb-3">
+        <label class="form-label fw-bold">Edad (Meses)</label>
+        <input 
+          type="number" 
+          class="form-control" 
+          [(ngModel)]="pezForm.edadMeses" 
+          name="edadMeses" 
+        />
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label fw-bold">Pecera Asignada</label>
+      <input
+        type="text"
+        class="form-control"
+        [(ngModel)]="pezForm.peceraAsignada"
+        name="peceraAsignada"
+        placeholder="Ej: P-A10"
+      />
+    </div>
+
+    <div class="d-flex justify-content-end gap-2 mt-4">
+      <button type="button" class="btn btn-secondary" (click)="cancelar()">Cancelar</button>
+      <button type="submit" class="btn btn-primary" [disabled]="!form.valid">
+        {{ modo === 'crear' ? 'Guardar Pez' : 'Actualizar Cambios' }}
+      </button>
+    </div>
+  </form>
+</div>

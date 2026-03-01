@@ -1,0 +1,670 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\Example_MVC.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Example_MVC\\Example_MVC.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Example_MVC\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Example_MVC\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\demo_db.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Documentacion\\demo_db.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\demoDb\\Pez.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\DbModel\\demoDb\\Pez.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\PezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\PezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\IPezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\IPezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Categor\u00EDaPezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Categor\u00EDaPezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\ICategor\u00EDapezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\ICategor\u00EDapezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\PezRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Repository\\PezRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\Mvc.Repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Repository\\Mvc.Repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\IPezrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Repository\\IPezrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\Categor\u00EDaPezRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Repository\\Categor\u00EDaPezRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\ICategor\u00EDaPezRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Repository\\ICategor\u00EDaPezRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\PezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Bussnies\\PezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\Mvc.Bussnies.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Bussnies\\Mvc.Bussnies.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\IPezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Bussnies\\IPezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\ICategor\u00EDaPezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Bussnies\\ICategor\u00EDaPezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\Categor\u00EDaPezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Bussnies\\Categor\u00EDaPezBussnies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.IBussnies\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.IBussnies\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.IBussnies\\Mvc.IBussnies.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.IBussnies\\Mvc.IBussnies.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Api\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Mvc.Api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Api\\Mvc.Api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Mvc.Api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Api\\Mvc.Api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Controllers\\Categor\u00EDaPezController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Api\\Controllers\\Categor\u00EDaPezController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Controllers\\PezController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Api\\Controllers\\PezController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Mvc.Bussnies\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Example_MVC\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\Controllers\\PezControler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Example_MVC\\Controllers\\PezControler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DtoModel\\DtoModel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\DtoModel\\DtoModel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DtoModel\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\DtoModel\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\demoDb\\_demoContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\DbModel\\demoDb\\_demoContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\MapeoDatabase||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Documentacion\\MapeoDatabase||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\crud generico||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Documentacion\\crud generico||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\DbModel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\DbModel\\DbModel.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\demoDb\\Categor\u00EDaPez.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\DbModel\\demoDb\\Categor\u00EDaPez.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\datos_prueba.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Documentacion\\datos_prueba.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\datos_prueba.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Documentacion\\datos_prueba.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\demo_db.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BACKEND\\Documentacion\\demo_db.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "BACKEND\\Example_MVC\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\appsettings.Development.json",
+              "RelativeToolTip": "BACKEND\\Example_MVC\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-01T07:55:09.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PezBussnies.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\PezBussnies.cs",
+              "RelativeDocumentMoniker": "BACKEND\\PezBussnies.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\PezBussnies.cs",
+              "RelativeToolTip": "BACKEND\\PezBussnies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:47:18.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Categor\u00EDaPezBussnies.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Categor\u00EDaPezBussnies.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Categor\u00EDaPezBussnies.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Categor\u00EDaPezBussnies.cs",
+              "RelativeToolTip": "BACKEND\\Categor\u00EDaPezBussnies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:46:37.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IPezBussnies.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\IPezBussnies.cs",
+              "RelativeDocumentMoniker": "BACKEND\\IPezBussnies.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\IPezBussnies.cs",
+              "RelativeToolTip": "BACKEND\\IPezBussnies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:46:27.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ICategor\u00EDapezBussnies.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\ICategor\u00EDapezBussnies.cs",
+              "RelativeDocumentMoniker": "BACKEND\\ICategor\u00EDapezBussnies.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\ICategor\u00EDapezBussnies.cs",
+              "RelativeToolTip": "BACKEND\\ICategor\u00EDapezBussnies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:46:22.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Categor\u00EDaPezRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\Categor\u00EDaPezRepository.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Repository\\Categor\u00EDaPezRepository.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\Categor\u00EDaPezRepository.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Repository\\Categor\u00EDaPezRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:34:19.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "BACKEND\\Example_MVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\appsettings.json",
+              "RelativeToolTip": "BACKEND\\Example_MVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-01T06:10:51.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Example_MVC.csproj",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\Example_MVC.csproj",
+              "RelativeDocumentMoniker": "BACKEND\\Example_MVC\\Example_MVC.csproj",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\Example_MVC.csproj",
+              "RelativeToolTip": "BACKEND\\Example_MVC\\Example_MVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T06:11:12.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICategor\u00EDaPezRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\ICategor\u00EDaPezRepository.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Repository\\ICategor\u00EDaPezRepository.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\ICategor\u00EDaPezRepository.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Repository\\ICategor\u00EDaPezRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:17:09.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Mvc.Bussnies.csproj",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\Mvc.Bussnies.csproj",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Bussnies\\Mvc.Bussnies.csproj",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\Mvc.Bussnies.csproj",
+              "RelativeToolTip": "BACKEND\\Mvc.Bussnies\\Mvc.Bussnies.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T06:18:22.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pez.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\demoDb\\Pez.cs",
+              "RelativeDocumentMoniker": "BACKEND\\DbModel\\demoDb\\Pez.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\demoDb\\Pez.cs",
+              "RelativeToolTip": "BACKEND\\DbModel\\demoDb\\Pez.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T05:59:24.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "demo_db.sql ",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\demo_db.sql",
+              "RelativeDocumentMoniker": "BACKEND\\Documentacion\\demo_db.sql",
+              "ToolTip": "demo_db.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-01T04:52:19.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IPezBussnies.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\IPezBussnies.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Bussnies\\IPezBussnies.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\IPezBussnies.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Bussnies\\IPezBussnies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:21:43.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PezBussnies.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\PezBussnies.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Bussnies\\PezBussnies.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\PezBussnies.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Bussnies\\PezBussnies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:18:30.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IPezrepository.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\IPezrepository.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Repository\\IPezrepository.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\IPezrepository.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Repository\\IPezrepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:35:41.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PezRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\PezRepository.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Repository\\PezRepository.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\PezRepository.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Repository\\PezRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:15:41.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Mvc.Repository.csproj",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\Mvc.Repository.csproj",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Repository\\Mvc.Repository.csproj",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Repository\\Mvc.Repository.csproj",
+              "RelativeToolTip": "BACKEND\\Mvc.Repository\\Mvc.Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T06:17:42.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ICategor\u00EDaPezBussnies.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\ICategor\u00EDaPezBussnies.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Bussnies\\ICategor\u00EDaPezBussnies.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\ICategor\u00EDaPezBussnies.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Bussnies\\ICategor\u00EDaPezBussnies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:20:35.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Categor\u00EDaPezBussnies.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\Categor\u00EDaPezBussnies.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Bussnies\\Categor\u00EDaPezBussnies.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\Categor\u00EDaPezBussnies.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Bussnies\\Categor\u00EDaPezBussnies.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:22:55.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Program.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Program.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Api\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:26:27.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Mvc.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Mvc.Api.csproj",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Api\\Mvc.Api.csproj",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Mvc.Api.csproj",
+              "RelativeToolTip": "BACKEND\\Mvc.Api\\Mvc.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T06:31:22.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.IBussnies\\Class1.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.IBussnies\\Class1.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.IBussnies\\Class1.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.IBussnies\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:18:12.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Mvc.IBussnies.csproj",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.IBussnies\\Mvc.IBussnies.csproj",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.IBussnies\\Mvc.IBussnies.csproj",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.IBussnies\\Mvc.IBussnies.csproj",
+              "RelativeToolTip": "BACKEND\\Mvc.IBussnies\\Mvc.IBussnies.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T06:18:07.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\appsettings.json",
+              "RelativeToolTip": "BACKEND\\Mvc.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-01T06:27:35.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Mvc.Api.http",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Mvc.Api.http",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Api\\Mvc.Api.http",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Mvc.Api.http",
+              "RelativeToolTip": "BACKEND\\Mvc.Api\\Mvc.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-03-01T06:26:56.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Categor\u00EDaPezController.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Controllers\\Categor\u00EDaPezController.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Api\\Controllers\\Categor\u00EDaPezController.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Controllers\\Categor\u00EDaPezController.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Api\\Controllers\\Categor\u00EDaPezController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:25:36.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PezController.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Controllers\\PezController.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Api\\Controllers\\PezController.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Api\\Controllers\\PezController.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Api\\Controllers\\PezController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAYwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:25:20.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\Class1.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Mvc.Bussnies\\Class1.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Mvc.Bussnies\\Class1.cs",
+              "RelativeToolTip": "BACKEND\\Mvc.Bussnies\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:20:33.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\Program.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Example_MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\Program.cs",
+              "RelativeToolTip": "BACKEND\\Example_MVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:10:34.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PezControler.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\Controllers\\PezControler.cs",
+              "RelativeDocumentMoniker": "BACKEND\\Example_MVC\\Controllers\\PezControler.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Example_MVC\\Controllers\\PezControler.cs",
+              "RelativeToolTip": "BACKEND\\Example_MVC\\Controllers\\PezControler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:07:34.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DtoModel.csproj",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DtoModel\\DtoModel.csproj",
+              "RelativeDocumentMoniker": "BACKEND\\DtoModel\\DtoModel.csproj",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DtoModel\\DtoModel.csproj",
+              "RelativeToolTip": "BACKEND\\DtoModel\\DtoModel.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T06:04:27.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DtoModel\\Class1.cs",
+              "RelativeDocumentMoniker": "BACKEND\\DtoModel\\Class1.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DtoModel\\Class1.cs",
+              "RelativeToolTip": "BACKEND\\DtoModel\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:03:47.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DbModel.csproj",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\DbModel.csproj",
+              "RelativeDocumentMoniker": "BACKEND\\DbModel\\DbModel.csproj",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\DbModel.csproj",
+              "RelativeToolTip": "BACKEND\\DbModel\\DbModel.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T06:01:04.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_demoContext.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\demoDb\\_demoContext.cs",
+              "RelativeDocumentMoniker": "BACKEND\\DbModel\\demoDb\\_demoContext.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\demoDb\\_demoContext.cs",
+              "RelativeToolTip": "BACKEND\\DbModel\\demoDb\\_demoContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:00:05.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Categor\u00EDaPez.cs",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\demoDb\\Categor\u00EDaPez.cs",
+              "RelativeDocumentMoniker": "BACKEND\\DbModel\\demoDb\\Categor\u00EDaPez.cs",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\DbModel\\demoDb\\Categor\u00EDaPez.cs",
+              "RelativeToolTip": "BACKEND\\DbModel\\demoDb\\Categor\u00EDaPez.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T05:56:48.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MapeoDatabase",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\MapeoDatabase",
+              "RelativeDocumentMoniker": "BACKEND\\Documentacion\\MapeoDatabase",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\MapeoDatabase",
+              "RelativeToolTip": "BACKEND\\Documentacion\\MapeoDatabase",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAACSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-01T05:56:44.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "datos_prueba.sql ",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\datos_prueba.sql",
+              "RelativeDocumentMoniker": "BACKEND\\Documentacion\\datos_prueba.sql",
+              "ToolTip": "datos_prueba.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-01T04:52:14.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "crud generico",
+              "DocumentMoniker": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\crud generico",
+              "RelativeDocumentMoniker": "BACKEND\\Documentacion\\crud generico",
+              "ToolTip": "C:\\Users\\vboxuser\\Downloads\\taller-crud-main\\taller-crud-main\\BACKEND\\Documentacion\\crud generico",
+              "RelativeToolTip": "BACKEND\\Documentacion\\crud generico",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-01T04:52:12.621Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

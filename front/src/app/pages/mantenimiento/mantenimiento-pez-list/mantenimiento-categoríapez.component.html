@@ -1,0 +1,105 @@
+<div class="container py-3">
+  <div class="card mb-3">
+    <div class="card-body">
+      <h2 class="h5 mb-3">Filtros de búsqueda</h2>
+
+      <form class="row g-3">
+        <div class="col-12 col-md-6">
+          <label for="filtroEspecie" class="form-label">Especie</label>
+          <input
+            id="filtroEspecie"
+            type="text"
+            class="form-control"
+            placeholder="Ej: Amphiprioninae"
+            [(ngModel)]="filtroEspecie"
+            name="filtroEspecie"
+          />
+        </div>
+
+        <div class="col-12 col-md-6">
+          <label for="filtroNombre" class="form-label">Nombre Común</label>
+          <input
+            id="filtroNombre"
+            type="text"
+            class="form-control"
+            placeholder="Ej: Pez Payaso"
+            [(ngModel)]="filtroNombre"
+            name="filtroNombre"
+          />
+        </div>
+
+        <div class="col-12 d-flex justify-content-end gap-2">
+          <button type="button" class="btn btn-primary" (click)="buscar()">Buscar</button>
+          <button type="button" class="btn btn-outline-secondary" (click)="limpiarFiltros()">
+            Limpiar
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-body table-wrapper">
+      <div class="table-responsive">
+        <table class="table table-bordered table-striped">
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Especie</th>
+              <th scope="col">Nombre Común</th>
+              <th scope="col">Color</th>
+              <th scope="col">Edad (Meses)</th>
+              <th scope="col">Pecera</th>
+              <th scope="col">
+                <button type="button" class="btn btn-primary" (click)="abrirAgregar()">
+                  Agregar Pez
+                </button>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (item of peces(); track item.id) {
+              <tr>
+                <td>{{ item.id }}</td>
+                <td>{{ item.especie }}</td>
+                <td>{{ item.nombreComun }}</td>
+                <td>{{ item.color }}</td>
+                <td>{{ item.edadMeses }}</td>
+                <td>{{ item.peceraAsignada }}</td>
+                <td>
+                  <button
+                    type="button"
+                    class="btn btn-sm btn-warning me-2"
+                    (click)="abrirEditar(item)"
+                  >
+                    Editar
+                  </button>
+                  <button type="button" class="btn btn-sm btn-danger" (click)="eliminarPez(item)">
+                    Eliminar
+                  </button>
+                </td>
+              </tr>
+            } @empty {
+              <tr>
+                <td colspan="7" class="text-center">No hay peces registrados.</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  @if (mostrarModal) {
+    <div class="modal-backdrop-custom" (click)="cerrarModal()"></div>
+    <div class="modal-custom" role="dialog" aria-modal="true">
+      <app-mantenimiento-pez-editar
+        [pez]="pezSeleccionado"
+        [categorias]="categorias"
+        [modo]="modoEdicion"
+        (cancelado)="cerrarModal()"
+        (guardado)="onGuardado()"
+      />
+    </div>
+  }
+</div>
